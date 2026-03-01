@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MyConstraintLayout</string>
+    <string name="to_label">To:</string>
+    <string name="email_hint">Enter email address</string>
+    <string name="subject_hint">Subject</string>
+    <string name="message_hint">Message</string>
+    <string name="send_button">Send</string>
+
+
+    <string name="customer_hint">Nombre</string>
+    <string name="employee_hint">Nombre</string>
+    <string name="station_hint">Nombre de la estación</string>
+    <string name="fuel_type_hint">Tipo de gasolina </string>
+    <string name="quantity_hint">Cantidad</string>
+    <string name="notes_hint">Observaciones</string>
+    <string name="register_button">Realizar solicitud</string>
+    <string name="customer_label">Cliente: </string>
+    <string name="employee_label">Empleado: </string>
+</resources>
